@@ -1,0 +1,44 @@
+*{
+    padding: 0;
+    box-sizing: border-box;
+    margin: 0;
+}
+
+body{
+    background: black;
+    font-family: sans-serif;
+    color: white;
+}
+
+.hero-section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap:wrap;
+    padding: 120px;
+    gap: 5rem; ;
+}
+
+img{
+    width: 200px;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(255,255,255,0.1);
+}
+
+.poster-card{
+    flex: 11200px;
+    width: 250px;
+    text-align: center;
+    transition: transform 0.3s ease;
+    transform: translateY(-10px);
+
+}
+
+p{
+    font-size: 1.1rem;
+    margin: 10px 0 5px 0;
+
+}
+
+
